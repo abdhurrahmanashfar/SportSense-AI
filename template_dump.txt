@@ -1,0 +1,142 @@
+
+Title of the Project
+
+
+
+
+
+
+
+
+Name: 
+Index No:
+
+
+
+
+
+
+
+
+
+
+London Metropolitan University
+2018 March
+ 
+	
+Declaration
+	
+
+Dedication
+
+Acknowledgements
+Thank those who helped (supervisor, friends, parents, etc.) you. Abstract
+Use approximately 300 words to summaries the subject matter of the report, the problem being solved, the motivation for solving it, the approach taken, your findings and conclusions. 
+Complete the abstract after you have completed the rest of the report. It normally takes several revisions to achieve a good abstract. 
+This should be one page description that comprises of the problem that you address, your approach (users, input, output, and process), analysis & design, implementation, valuation and conclusion. Write more about your work. Do not use citations, abbreviations and further works in the abstract.
+
+
+Table of Contents
+Here you should list headings of chapters/sections/subsections with page numbers.
+
+	
+
+Table of figures
+Here you should list captions of Figures followed by names, with page numbers. 
+
+
+Table of tables
+Here you should list captions of Tables followed by names, with page numbers.
+
+
+
+
+
+Abbreviations
+A shortened or contracted form of a word or phrase, used to represent the whole, as Dr. for Doctor, U.S. for United States, lb. for pound.
+
+Chapter 1 Introduction
+Every chapter should start with an introductory paragraph to summaries the content. This tells the reader both how this chapter follows on from previous chapters, and what to expect in the chapter. Do not just repeat the table of contents for the chapter.
+Aim & Objectives 
+State what was to be achieved in the project?
+Motivation
+Describe why the problem is worth solving
+
+Chapter 2 Background and Problem Statement
+
+Introductory paragraph
+Introduction
+In your own words, provide a description of the problem domain
+Literature Review
+Present the ‘state-of-the-art’ of product/systems in this area. You should organize this in some other way than by company or by date in order to show your understanding!
+Problem Statement
+Clearly state the problem that you are attempting to solve in your project
+Similar Systems
+Same content as Interim report can be added
+Proposed System
+Same content as Interim report can be added
+
+Chapter 3 project management
+ Introductory Paragraph
+Approach
+Discuss how you planned the project, and why you planned it the way you did
+Initial Project Plan
+Show your initial project plan in the form of a Gantt chart and a brief description, showing planned dates. If your task names are not self-explanatory, provide a table to explain the tasks.
+Problems and Changes to the Plan
+Identify problems you faced that caused you to change the plan, and justify the changes.
+Final Project Record
+Show your final project plan in the form of a Gantt chart and a brief description, showing actual dates.
+
+
+Chapter 4 feasibility study 
+Terms, a feasibility study involves taking a judgment call on whether a project is doable
+Introductory Paragraph
+Time feasibility
+Time Feasibility is the most important for project success. A project will fail if not completed on time.
+Cost feasibility.
+Helps organizations assess the viability, cost, and benefits associated with projects before financial resources are allocated
+Scope feasibility 
+Scope of Feasibility Studies are in depth technical evaluations of your objectives
+Technical feasibility.
+There will be high possibilities of implementing the propose system
+Economic feasibility  
+Analysis of a project's costs and revenues in an effort to determine whether or not it is logical and possible to complete
+
+
+Chapter 5 design
+Introductory paragraph
+Introduction your choice of proposed system design
+Hardware and software requirements
+Evaluating of solutions
+Solution evaluation in project analysis is the assessment of existing, or potential solutions. Discuss how well your solution solves the problem.
+
+ Chapter 6 implementation
+
+  Introductory paragraph
+  Implementation is the carrying out, a method, or any design, idea, model, specification, and standard or for doing project. (E.g. firewall configurations, any configurations). Then if you want to include screenshot for the document. You can include screenshots. 
+
+         Chapter 7 testing and verification
+        You must include test plan and test cases for this task.
+
+Chapter 8 EVALUATION and CONCLUSION 
+You must include critically EVALUATION and CONCLUSION from your project. (Summaries the project and your solution in one or two paragraphs.
+
+References 
+Include a list of references cited in the report here. Either use the [numbered] or [name’date] convention
+
+Appendices 
+Log sheet
+Additional screenshots of the system
+
+
+
+
+
+
+
+
+
+
+
+
+

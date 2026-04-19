@@ -1,0 +1,32 @@
+*Aim & Objectives* 
+- At least 5 objectives
+- 1 to 2 sentences each per objective
+
+Chapter 1: Introduction - 1-2 Pages
+
+Motivation - Half a page
+
+Should have more than 15 references/citations
+
+*Literature Review* - 10 pages
+
+Write about technology, history, functionality
+
+3 similar systems with at least 1 image per system and also a comparison
+
+*Proposed Solution* - 10 to 15 pages
+
+3 types of designing diagrams
+
+*3.4 Design* - Need interface diagrams
+
+Black box Whitebox testing
+
+
+1. Basic formatting issues - Too many white spaces, paragraphs not aligned correctly, not use 1.5 line space, Need to make sure you have correct numbering under chapters
+2. Citation issues - Citations are correct but very basic type (every paragraph there is a citation at the end type), some have only 1 citation for the whole chapter at all paragraphs (better to use 2 or more in few paragraphs at least), some do wrong citations - I prefer Harvard as its undergraduate level, can not use n. d. whatsoever, some don't put citations thinking they add them later is also not good, try to use latest contents as much as possible (can use 90's or 80's citations when you want to highlight the historic aspects but if you are referring techs, any usage in the industry, and when want to talk about the theories and current trends then they have to be latest.  
+3. Similar systems - Need to add existing systems and need to have a very good idea about their system functionality, Its a must to add 1 screenshot of each of the similar system, Finally you need to add a table comparing their features, Columns should be like Features, System1, System2, System3, Proposed system, Rows should be your comparison of different features.
+4. Design diagrams - Your diagrams should reflect your system functionality, however you can further improve it at your FINAL report as well. 
+5. Implementation - Need to add few screenshots of your current work done so far
+6. Test plan - Here add only plans not Test cases at this stage
+
